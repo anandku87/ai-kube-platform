@@ -1,0 +1,7 @@
+appName: petclinic
+containerPort: 8080
+image:
+  repository: springcommunity/spring-petclinic
+  tag: latest
+service:
+  port: 8080
